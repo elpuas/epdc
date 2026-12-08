@@ -1,0 +1,51 @@
+---
+title: "WordPress 7.2: what changes and when to update your site"
+lang: "en"
+description: "Explore what WordPress 7.2 brings to collaboration, automation, and editing, and what to test before updating your site."
+image: "/posts/wordpress-7-2/WordPress 7.2 blue palette illustration.webp"
+date: "2026-12-08"
+author: Alfredo Navas
+translationKey: "wordpress-7-2-site-update"
+---
+
+import HeroImage from '../../../public/posts/wordpress-7-2/WordPress 7.2 blue palette illustration.webp';
+import NotesImage from '../../../public/posts/wordpress-7-2/Emojis-in-Notes.webp';
+import EditorPanelImage from '../../../public/posts/wordpress-7-2/Forms-Global.webp';
+import IpsumThemeImage from '../../../public/posts/wordpress-7-2/Ipsum-theme-preview-bento-scaled-1.webp';
+import {Image} from 'astro:assets';
+
+<div class="blog-hero-image">
+    {HeroImage && <Image width={1020} height={638} src={HeroImage} alt="Illustration about the new features and review process for WordPress 7.2" />}
+</div>
+
+WordPress 7.2 is scheduled for December 8. The new release brings changes for people who edit content and expands the possibilities for integrating automation and artificial intelligence tools. If your site is already running, the practical questions are what the update adds and what you should test before applying it. [See the WordPress 7.2 release schedule](https://make.wordpress.org/core/7-2/).
+
+## Review content as a team
+
+Editor Notes now appear next to the content and support reactions. When one person writes and another reviews, they can discuss a block directly on the page they are preparing. [Explore what is new in the editor](https://developer.wordpress.org/news/2026/11/whats-new-for-developers-november-2026/).
+
+<div class="blog-image" style="text-align: center;">
+    {NotesImage && <Image width={1024} height={576} src={NotesImage} alt="Emoji reactions in WordPress 7.2 editor Notes" />}
+</div>
+
+## More options for AI and automation integrations
+
+WordPress expands the functions an integration can use to access content, users, and settings according to its permissions. For example, a connected tool could help identify articles that need review. That still requires configuring an integration for the specific workflow. [Read the official WordPress 7.2 Field Guide](https://make.wordpress.org/core/2026/11/20/wordpress-7-2-field-guide/).
+
+## Other new features in WordPress 7.2
+
+The editor refreshes the sidebar where you adjust the blocks on a page. [The WordPress 7.2 Beta 1 announcement](https://wordpress.org/news/2026/10/wordpress-7-2-beta-1-is-ready-for-download-and-testing/) introduces this change.
+
+<div class="blog-image" style="text-align: center;">
+    {EditorPanelImage && <Image width={1024} height={576} src={EditorPanelImage} alt="New block settings sidebar in WordPress 7.2" />}
+</div>
+
+Ipsum is the new default theme. It is designed for blogs and offers several color and typography combinations. [Read the Ipsum documentation](https://wordpress.org/documentation/article/ipsum/).
+
+<div class="blog-image" style="text-align: center;">
+    {IpsumThemeImage && <Image width={1020} height={680} src={IpsumThemeImage} alt="Four views of the WordPress 7.2 default theme, Ipsum" />}
+</div>
+
+## When to update your site
+
+If you have an EPDC support and maintenance plan, this review is already included. Before updating your site to WordPress 7.2, we test theme and plugin compatibility on a staging copy. We also verify that the features you use every day, such as forms or the checkout process, still work before updating the live site.
