@@ -5,6 +5,7 @@ const blogCollection = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(), 
+    excerpt: z.string().optional(),
     // Handle date field
     date: z.string().transform((str) => new Date(str)).optional(),
     // Simplified image field - no complex preprocessing needed

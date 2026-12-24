@@ -252,6 +252,30 @@ pre {
 	}
 }
 
+.blog-comparison {
+	overflow-x: auto;
+	margin-block: var(--space-xl);
+
+	&:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: -2px;
+	}
+
+	table {
+		width: 100%;
+		border-collapse: collapse;
+	}
+
+	th,
+	td {
+		padding: var(--space-sm);
+		border-block-end: 1px solid currentColor;
+		text-align: start;
+		vertical-align: top;
+		overflow-wrap: anywhere;
+	}
+}
+
 .prose {
 	a {
 		text-decoration: underline;

@@ -47,7 +47,7 @@ const {
 } = Astro.props as Props;
 
 const pubDate = publishedAt ?? date;
-const summary = excerpt || description;
+const summary = description || excerpt;
 const heroImage = featuredImage ?? image;
 const absoluteHeroImage = heroImage
 	? new URL(heroImage, Astro.site ?? Astro.url).toString()
