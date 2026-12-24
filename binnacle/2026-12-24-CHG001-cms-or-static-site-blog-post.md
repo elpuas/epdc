@@ -6,6 +6,8 @@ The closing call to action points to the contact page in the reader's language.
 
 Key passages in each translation use the blog’s existing emphasis style.
 
+All three translations credit Alfredo Navas as the author.
+
 The blog collection now supports an optional editorial excerpt for cards. The article layout uses the SEO description when supplied. The comparison table can scroll horizontally when needed.
 
 ## Files affected
